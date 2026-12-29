@@ -21,4 +21,4 @@ Dimensions & Clearance
 - spider_chain.f3d` — Editable Autodesk Fusion source archive
 - spider_chain.step` — Standard STEP file for viewing, measurement, and manufacturing
 
-![Spider case final CAD view](images\chain_func_spider.png)
+![Spider case final CAD view](https://github.com/Blopfy/wearify-/blob/ce7052f338df73a41bdab1359c8dc744dee49ea3/images/chain_func_spider.png)
